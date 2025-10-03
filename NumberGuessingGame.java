@@ -20,7 +20,7 @@ public class NumberGuessingGame {
                 attempts++;
                 
                 if (guess < 1 || guess > 100) {
-                    System.out.println("Please enter a number between 1 and 100. Try again!");
+                    System.out.println("Please enter a number between 1 and 100. Try again!"); 
                     attempts--;
                     continue;
                 }
